@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configurações básicas do documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título da aba do navegador -->
+  <title>Sobremesas da Milena | Bolos e doces artesanais em Parnamirim/RN</title>
+
+  <!-- Descrição usada por buscadores e compartilhamentos -->
+  <meta
+    name="description"
+    content="Sobremesas da Milena: bolos caseiros, mousses e sobremesas artesanais em Parnamirim/RN. Atendimento por WhatsApp, com entrega e retirada."
+  />
+
+  <!-- Arquivo CSS separado para manter o projeto mais organizado -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--
+    CABEÇALHO FIXO
+    - Mantém a marca visível
+    - Facilita a navegação entre as seções
+  -->
+  <header class="cabecalho">
+    <div class="container topo">
+      <a href="#inicio" class="marca" aria-label="Ir para o início">
+        <span class="marca-titulo">Sobremesas da Milena</span>
+        <span class="marca-subtitulo">Bolos e doces artesanais em Parnamirim/RN</span>
+      </a>
+
+      <!-- Menu principal com links internos -->
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão de ação rápida no topo -->
+      <a
+        class="botao botao-topo"
+        href="https://wa.me/5584991564460"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Pedir agora
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!--
+      HERO
+      - Área principal de apresentação
+      - Texto forte + botão + imagem de destaque
+    -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <span class="etiqueta">Feito com carinho e capricho</span>
+          <h1>Doces artesanais para transformar qualquer momento em algo especial</h1>
+          <p>
+            A Sobremesas da Milena reúne bolos caseiros, sobremesas no pote, mousses e outras delícias
+            feitas com sabor de casa, apresentação bonita e aquele toque que conquista já no primeiro olhar.
+          </p>
+
+          <!-- Lista curta para reforçar vantagens -->
+          <ul class="hero-lista">
+            <li>Atendimento direto pelo WhatsApp</li>
+            <li>Entrega e retirada em Parnamirim/RN</li>
+            <li>Produção artesanal com muito cuidado</li>
+          </ul>
+
+          <!-- Botões principais -->
+          <div class="hero-botoes">
+            <a
+              class="botao botao-principal"
+              href="https://wa.me/5584991564460"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chamar no WhatsApp
+            </a>
+
+            <a class="botao botao-secundario" href="#galeria">Ver catálogo</a>
+          </div>
+        </div>
+
+        <!-- Card visual com imagem principal -->
+        <div class="hero-imagem-card">
+          <img
+            src="imagens/bolo_ninho-com-morango.jpeg"
+            alt="Bolo com cobertura cremosa e morangos frescos"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!--
+      FAIXA DE DIFERENCIAIS
+      - Mostra vantagens da marca de forma rápida
+    -->
+    <section class="faixa-destaque">
+      <div class="container diferenciais">
+        <article class="diferencial">
+          <h2>Sabor caseiro</h2>
+          <p>Doces com aquele jeitinho acolhedor que lembra sobremesa feita com carinho em casa.</p>
+        </article>
+
+        <article class="diferencial">
+          <h2>Visual caprichado</h2>
+          <p>Produtos pensados para encantar no sabor e também na apresentação.</p>
+        </article>
+
+        <article class="diferencial">
+          <h2>Pedido fácil</h2>
+          <p>Escolha sua sobremesa e fale direto pelo WhatsApp, sem complicação.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--
+      PRODUTOS
+      - Introduz as categorias principais do catálogo
+    -->
+    <section class="secao" id="produtos">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <span class="mini-titulo">Catálogo</span>
+          <h2>Nossas delícias</h2>
+          <p>
+            Opções artesanais para o dia a dia, para presentear ou para deixar uma ocasião ainda mais gostosa.
+          </p>
+        </div>
+
+        <div class="grade-produtos">
+          <article class="card-produto">
+            <div class="card-icone">🍰</div>
+            <h3>Bolos caseiros</h3>
+            <p>Bolos fofinhos, saborosos e com coberturas que deixam qualquer mesa mais bonita.</p>
+          </article>
+
+          <article class="card-produto">
+            <div class="card-icone">🥣</div>
+            <h3>Sobremesas no pote</h3>
+            <p>Perfeitas para quem quer praticidade sem abrir mão de um doce bonito e bem feito.</p>
+          </article>
+
+          <article class="card-produto">
+            <div class="card-icone">✨</div>
+            <h3>Mousses</h3>
+            <p>Textura cremosa, sabores delicados e aquele equilíbrio gostoso que dá vontade de repetir.</p>
+          </article>
+
+          <article class="card-produto">
+            <div class="card-icone">💝</div>
+            <h3>Para várias ocasiões</h3>
+            <p>Tem opção para sobremesa do dia, café da tarde, mimo especial ou comemorações.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      GALERIA
+      - Exibe fotos reais dos produtos
+      - Parte importante para gerar interesse
+    -->
+    <section class="secao secao-suave" id="galeria">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <span class="mini-titulo">Galeria</span>
+          <h2>Um catálogo com cara de quero mais</h2>
+          <p>
+            Alguns dos produtos da Sobremesas da Milena, feitos com cuidado, acabamento bonito e muito sabor.
+          </p>
+        </div>
+
+        <div class="grade-galeria">
+          <figure class="card-galeria card-galeria-destaque">
+            <img
+              src="imagens/mousse_chocolate-branco.jpeg"
+              alt="Mousse de chocolate branco em porções individuais"
+            />
+            <figcaption>
+              <strong>Mousse de chocolate branco</strong>
+              <span>Delicado, cremoso e com apresentação elegante.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card-galeria">
+            <img
+              src="imagens/bolo_brigadeiro.jpeg"
+              alt="Bolo de brigadeiro com cobertura de chocolate e brigadeiros"
+            />
+            <figcaption>
+              <strong>Bolo de brigadeiro</strong>
+              <span>Cobertura generosa e muito chocolate.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card-galeria">
+            <img
+              src="imagens/bolo_ninho.jpeg"
+              alt="Bolo ninho decorado com brigadeiros"
+            />
+            <figcaption>
+              <strong>Bolo ninho</strong>
+              <span>Caprichado e perfeito para adoçar qualquer ocasião.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card-galeria">
+            <img
+              src="imagens/bolo_ninho-com-morango.jpeg"
+              alt="Bolo com cobertura branca e morangos frescos"
+            />
+            <figcaption>
+              <strong>Bolo com morangos</strong>
+              <span>Visual bonito e sabor marcante.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card-galeria">
+            <img
+              src="imagens/mouse_brigadeiro.jpeg"
+              alt="Sobremesa de brigadeiro em porção individual"
+            />
+            <figcaption>
+              <strong>Sobremesa de brigadeiro</strong>
+              <span>Porção individual cremosa e muito convidativa.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card-galeria">
+            <img
+              src="imagens/mousse_abacaxi.jpeg"
+              alt="Mousse de abacaxi com camadas em pote"
+            />
+            <figcaption>
+              <strong>Mousse de abacaxi</strong>
+              <span>Leve, bonita e com camadas bem visíveis.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card-galeria">
+            <img
+              src="imagens/mousse_chocolate.jpeg"
+              alt="Mousse de chocolate com cobertura intensa"
+            />
+            <figcaption>
+              <strong>Mousse de chocolate</strong>
+              <span>Cobertura intensa e acabamento bonito.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      SOBRE
+      - Humaniza a marca
+      - Traz um texto mais acolhedor
+    -->
+    <section class="secao" id="sobre">
+      <div class="container bloco-sobre">
+        <div class="sobre-imagem">
+          <img
+            src="imagens/mousse_chocolate-branco.jpeg"
+            alt="Sobremesa artesanal em pote da Sobremesas da Milena"
+          />
+        </div>
+
+        <div class="sobre-texto">
+          <span class="mini-titulo">Sobre a marca</span>
+          <h2>Mais do que vender doces, a ideia é entregar carinho em forma de sobremesa</h2>
+          <p>
+            A Sobremesas da Milena nasceu para oferecer produtos artesanais com sabor caseiro,
+            apresentação caprichada e aquele toque especial que faz diferença em cada detalhe.
+          </p>
+          <p>
+            Cada bolo, mousse ou sobremesa no pote é preparado com dedicação para chegar até você com
+            qualidade, beleza e um gosto que convida para a próxima colherada.
+          </p>
+          <p>
+            Seja para o café da tarde, um presente, um momento em família ou simplesmente para matar a vontade de doce,
+            aqui você encontra opções feitas para agradar de verdade.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      CTA FINAL
+      - Último convite para a pessoa entrar em contato
+    -->
+    <section class="secao cta" id="contato">
+      <div class="container">
+        <div class="cta-box">
+          <span class="mini-titulo">Contato</span>
+          <h2>Vamos adoçar o seu dia?</h2>
+          <p>
+            Fale agora pelo WhatsApp para fazer seu pedido, tirar dúvidas ou consultar as opções disponíveis.
+          </p>
+
+          <div class="cta-acoes">
+            <a
+              class="botao botao-principal"
+              href="https://wa.me/5584991564460"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Pedir pelo WhatsApp
+            </a>
+          </div>
+
+          <div class="contato-info">
+            <span>Parnamirim/RN</span>
+            <span>Entrega e retirada</span>
+            <span>(84) 99156-4460</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé com informações resumidas -->
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p><strong>Sobremesas da Milena</strong> • Bolos e doces artesanais</p>
+      <p>Parnamirim/RN • Entrega e retirada • Atendimento via WhatsApp</p>
+    </div>
+  </footer>
+
+  <!--
+    BOTÃO FLUTUANTE DO WHATSAPP
+    - Fica visível o tempo todo
+    - Ajuda a aumentar o contato
+  -->
+  <a
+    class="whatsapp-flutuante"
+    href="https://wa.me/5584991564460"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+  >
+    <span class="whatsapp-icone">✆</span>
+    <span class="whatsapp-texto">WhatsApp</span>
+  </a>
+</body>
+</html>

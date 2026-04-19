@@ -1,0 +1,624 @@
+/* =========================================================
+   VARIAVEIS GERAIS
+   Aqui ficam as cores, sombras e tamanhos principais.
+   Isso facilita ajustes futuros no visual do site.
+   ========================================================= */
+:root {
+  --rosa-principal: #de7ea8;
+  --rosa-secundario: #f7dce8;
+  --rosa-claro: #fff4f8;
+  --rosa-escuro: #b14f7c;
+  --branco: #ffffff;
+  --texto: #4b3d43;
+  --texto-suave: #725f68;
+  --linha: #f0d9e4;
+  --sombra-suave: 0 10px 30px rgba(74, 37, 55, 0.08);
+  --sombra-media: 0 16px 40px rgba(74, 37, 55, 0.12);
+  --largura-maxima: 1180px;
+  --raio-card: 22px;
+}
+
+/* =========================================================
+   RESET BASICO
+   Remove margens e paddings padroes do navegador.
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Deixa a rolagem entre secoes mais suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================================================
+   ESTILO GERAL DA PAGINA
+   ========================================================= */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--texto);
+  background: linear-gradient(180deg, #ffffff 0%, #fffafc 100%);
+  line-height: 1.6;
+}
+
+/* Imagens sempre responsivas */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Remove sublinhado padrao dos links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Container central que limita a largura do conteudo */
+.container {
+  width: min(92%, var(--largura-maxima));
+  margin: 0 auto;
+}
+
+/* =========================================================
+   CABECALHO
+   - Fixo no topo
+   - Fundo claro com leve transparencia
+   ========================================================= */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(240, 217, 228, 0.8);
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 0;
+}
+
+.marca {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.marca-titulo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--rosa-escuro);
+}
+
+.marca-subtitulo {
+  font-size: 0.92rem;
+  color: var(--texto-suave);
+}
+
+/* Menu principal */
+.menu ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.menu a {
+  font-weight: 700;
+  color: var(--texto);
+  transition: color 0.2s ease;
+}
+
+.menu a:hover {
+  color: var(--rosa-escuro);
+}
+
+/* =========================================================
+   BOTOES
+   - Classe base
+   - Variacoes principal, secundaria e topo
+   ========================================================= */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 14px 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+}
+
+.botao-principal,
+.botao-topo {
+  background: var(--rosa-principal);
+  color: var(--branco);
+  box-shadow: var(--sombra-suave);
+}
+
+.botao-secundario {
+  background: var(--branco);
+  color: var(--rosa-escuro);
+  border: 2px solid var(--rosa-principal);
+}
+
+/* =========================================================
+   HERO
+   Secao principal da pagina
+   ========================================================= */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 84px 0 70px;
+  background:
+    radial-gradient(circle at top right, rgba(247, 220, 232, 0.9), transparent 28%),
+    linear-gradient(135deg, #ffffff 0%, #fff7fb 58%, #fde9f1 100%);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Etiqueta pequena acima do titulo */
+.etiqueta {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--rosa-secundario);
+  color: var(--rosa-escuro);
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.12;
+  color: var(--rosa-escuro);
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 1.08rem;
+  max-width: 620px;
+  color: var(--texto);
+  margin-bottom: 22px;
+}
+
+/* Lista de beneficios no hero */
+.hero-lista {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.hero-lista li {
+  position: relative;
+  padding-left: 28px;
+  color: var(--texto-suave);
+  font-weight: 600;
+}
+
+.hero-lista li::before {
+  content: "•";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  color: var(--rosa-escuro);
+  font-size: 1.2rem;
+}
+
+/* Grupo dos botoes do hero */
+.hero-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Card da imagem principal */
+.hero-imagem-card {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  padding: 18px;
+  border-radius: 30px;
+  box-shadow: var(--sombra-media);
+}
+
+.hero-imagem-card img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* =========================================================
+   FAIXA DE DIFERENCIAIS
+   Pequeno bloco de confianca abaixo do hero
+   ========================================================= */
+.faixa-destaque {
+  margin-top: -18px;
+  padding-bottom: 20px;
+}
+
+.diferenciais {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.diferencial {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--sombra-suave);
+}
+
+.diferencial h2 {
+  font-size: 1.15rem;
+  color: var(--rosa-escuro);
+  margin-bottom: 8px;
+}
+
+.diferencial p {
+  color: var(--texto-suave);
+}
+
+/* =========================================================
+   SECOES GERAIS
+   Define o espacamento vertical padrao
+   ========================================================= */
+.secao {
+  padding: 80px 0;
+}
+
+.secao-suave {
+  background: linear-gradient(180deg, #fff7fb 0%, #ffffff 100%);
+}
+
+.cabecalho-secao {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 42px;
+}
+
+.mini-titulo {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--rosa-escuro);
+  margin-bottom: 10px;
+}
+
+.cabecalho-secao h2,
+.sobre-texto h2,
+.cta-box h2 {
+  font-size: 2.15rem;
+  line-height: 1.2;
+  color: var(--rosa-escuro);
+  margin-bottom: 12px;
+}
+
+.cabecalho-secao p,
+.sobre-texto p,
+.cta-box p {
+  color: var(--texto-suave);
+}
+
+/* =========================================================
+   CARDS DE PRODUTOS
+   ========================================================= */
+.grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card-produto {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio-card);
+  padding: 26px;
+  box-shadow: var(--sombra-suave);
+}
+
+.card-produto h3 {
+  color: var(--rosa-escuro);
+  margin-bottom: 10px;
+  font-size: 1.12rem;
+}
+
+.card-produto p {
+  color: var(--texto-suave);
+}
+
+/* Bloco visual pequeno no topo do card */
+.card-icone {
+  width: 54px;
+  height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--rosa-claro);
+  border-radius: 16px;
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+/* =========================================================
+   GALERIA
+   Usa grid para distribuir as imagens em colunas
+   ========================================================= */
+.grade-galeria {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 18px;
+}
+
+.card-galeria {
+  grid-column: span 4;
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--sombra-suave);
+}
+
+/* Card maior para a primeira imagem ganhar destaque */
+.card-galeria-destaque {
+  grid-column: span 6;
+}
+
+.card-galeria img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-galeria figcaption {
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px 18px;
+}
+
+.card-galeria strong {
+  color: var(--rosa-escuro);
+  font-size: 1rem;
+}
+
+.card-galeria span {
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+/* =========================================================
+   BLOCO SOBRE
+   Divide imagem e texto em duas colunas
+   ========================================================= */
+.bloco-sobre {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 34px;
+  align-items: center;
+}
+
+.sobre-imagem {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 28px;
+  padding: 18px;
+  box-shadow: var(--sombra-media);
+}
+
+.sobre-imagem img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.sobre-texto p + p {
+  margin-top: 16px;
+}
+
+/* =========================================================
+   CTA FINAL
+   Caixa central para incentivar o clique no WhatsApp
+   ========================================================= */
+.cta {
+  background:
+    radial-gradient(circle at bottom left, rgba(247, 220, 232, 0.75), transparent 26%),
+    linear-gradient(180deg, #fff7fb 0%, #ffffff 100%);
+}
+
+.cta-box {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 30px;
+  padding: 48px 26px;
+  box-shadow: var(--sombra-media);
+}
+
+.cta-acoes {
+  margin-top: 24px;
+}
+
+.contato-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.contato-info span {
+  background: var(--rosa-claro);
+  color: var(--rosa-escuro);
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+/* =========================================================
+   RODAPE
+   ========================================================= */
+.rodape {
+  padding: 28px 0 36px;
+  border-top: 1px solid var(--linha);
+  background: #fff5f9;
+}
+
+.rodape-conteudo {
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+.rodape-conteudo p + p {
+  margin-top: 6px;
+}
+
+/* =========================================================
+   BOTAO FLUTUANTE DO WHATSAPP
+   Fica preso no canto inferior direito
+   ========================================================= */
+.whatsapp-flutuante {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #ffffff;
+  box-shadow: 0 16px 35px rgba(37, 211, 102, 0.35);
+  font-weight: 700;
+}
+
+.whatsapp-flutuante:hover {
+  transform: translateY(-2px);
+}
+
+.whatsapp-icone {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   Ajustes para tablet e celular
+   ========================================================= */
+@media (max-width: 1080px) {
+  .hero-grid,
+  .bloco-sobre {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-produtos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .diferenciais {
+    grid-template-columns: 1fr;
+  }
+
+  .card-galeria,
+  .card-galeria-destaque {
+    grid-column: span 6;
+  }
+
+  .hero-imagem-card img,
+  .sobre-imagem img {
+    height: 400px;
+  }
+}
+
+@media (max-width: 760px) {
+  .topo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu ul {
+    gap: 12px;
+  }
+
+  .botao-topo {
+    display: none;
+  }
+
+  .hero {
+    padding: 58px 0 54px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .secao {
+    padding: 64px 0;
+  }
+
+  .grade-produtos {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .card-galeria,
+  .card-galeria-destaque {
+    grid-column: auto;
+  }
+
+  .card-galeria img {
+    height: 260px;
+  }
+
+  .hero-imagem-card img,
+  .sobre-imagem img {
+    height: auto;
+  }
+
+  .cabecalho-secao h2,
+  .sobre-texto h2,
+  .cta-box h2 {
+    font-size: 1.8rem;
+  }
+
+  .whatsapp-flutuante {
+    right: 14px;
+    bottom: 14px;
+    padding: 13px 14px;
+  }
+
+  .whatsapp-texto {
+    display: none;
+  }
+}
